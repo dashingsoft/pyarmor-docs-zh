@@ -238,32 +238,56 @@ Status of all obfuscated script types
 old
 ---
 
-.. literalinclude:: assets/old/foo.py
+.. code-block:: python
+
+   from pytransform import pyarmor_runtime
+   pyarmor_runtime()
+   __pyarmor__(__name__, __file__, b'\x50\x59\x41\x52\x4d...', 2)
 
 std
 ---
 
-.. literalinclude:: assets/std/foo.py
+.. code-block:: python
+
+   # Pyarmor 9.3.2 (group), 006000, btarmor, 2026-11-28T21:45:27.057263
+   from pyarmor_runtime_006000 import __pyarmor__
+   __pyarmor__(__name__, __file__, b'PY006000\x00\x03\r\x00\xf3\r\r\n\x80\...')
 
 bcc
 ---
 
-.. literalinclude:: assets/bcc/foo.py
+.. code-block:: python
+
+   # Pyarmor 9.3.2 (group), 006000, btarmor, 2026-11-28T21:45:27.643343
+   from pyarmor_runtime_006000 import __pyarmor__
+   __pyarmor__(__name__, __file__, b'PY006000\x00\x03\r\x01\x00\x00\x00\x00\x80...')
 
 mini
 ----
 
-.. literalinclude:: assets/mini/foo.py
+.. code-block:: python
+
+   # Pyarmor MINI r2, requires: pyarmor.mini >= 4.0
+   from pyarmor.mini.pyarmor_mini import __pyarmor__
+   __pyarmor__(__name__, b'PYARMIN\x02\x03\rP`o\x10\x0f\x0f~\x00\x00\x00\x85\x03...')
 
 vmc
 ---
 
-.. literalinclude:: assets/vmc/foo.py
+.. code-block:: python
+
+   # Pyarmor VMC 2, requires: pyarmor.mini >= 4.0
+   from pyarmor_vmc import __pyarmor__
+   __pyarmor__(__name__, b'PYARVMC\x01\x03\r\x00\x00\x00\x00\x00\x00 \x00\x00\x00$\x04...')
 
 ecc
 ---
 
-.. literalinclude:: assets/ecc/foo.py
+.. code-block:: python
+
+   # Pyarmor ECC 2, only for test
+   from pyarmor_ecc import __pyarmor__
+   __pyarmor__(__name__, b'PYARECC\x02\x03\r\x00\x00 \x00\x00\x00q\x03\x00\x00\xc0\x14...')
 
 rft
 ---
