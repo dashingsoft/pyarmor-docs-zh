@@ -44,8 +44,8 @@ Pyarmor 能够生成多种不同类型的加密脚本
     rft
       Pyarmor 9 通过重命名模块中函数，类，属性和变量等之后生成的脚本
 
-比较加密脚本的特征和性能
-========================
+加密脚本的特征和性能
+====================
 
 .. flat-table:: 表-1. 加密脚本类型特征表
    :header-rows: 2
@@ -197,11 +197,11 @@ Pyarmor 能够生成多种不同类型的加密脚本
      - 12355
 
 支持的平台
-----------
+==========
 
 .. flat-table:: 表-3. 加密脚本支持的平台表
    :header-rows: 1
-   :stub-columns: 2
+   :stub-columns: 1
 
    * - 系统架构
      - Pyarmor 7 [#]_
@@ -300,8 +300,8 @@ __ https://pypi.org/project/pyarmor.mini/#files
 .. _Status of Python versions: https://devguide.python.org/versions/
 .. _Python 3.16 发布计划: https://peps.python.org/pep-0826/
 
-不同类型加密脚本示例
-====================
+加密脚本示例
+============
 
 原始脚本 :file:`foo.py`
 
