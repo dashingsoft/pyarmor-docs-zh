@@ -9,10 +9,14 @@
 
 .. _本文档的发布地址: https://pyarmor.readthedocs.io/zh/stable/features.html
 
-比较不同加密脚本类型的特征和性能
-================================
+Pyarmor 的核心特征是混淆 Python 脚本
 
-Pyarmor 能够生成 8 种不同类型的加密脚本 (`查看脚本示例`__)
+- 混淆脚本还是正常脚本，可以被任何 Python 解释器执行
+- 提供多种不可逆的加密方式，使得混淆脚本不可能被恢复
+
+.. note:: Pyarmor 不是反调试工具，不能阻止内存拷贝等调试操作
+
+Pyarmor 能够生成多种不同类型的加密脚本
 
 .. glossary::
 
@@ -39,6 +43,9 @@ Pyarmor 能够生成 8 种不同类型的加密脚本 (`查看脚本示例`__)
 
     rft
       Pyarmor 9 通过重命名模块中函数，类，属性和变量等之后生成的脚本
+
+比较加密脚本的特征和性能
+========================
 
 .. flat-table:: 表-1. 加密脚本类型特征表
    :header-rows: 2
@@ -85,7 +92,7 @@ Pyarmor 能够生成 8 种不同类型的加密脚本 (`查看脚本示例`__)
      - ✓
    * - 扩展模块 [#]_
      - :cspan:`1` _pytransform.so
-     - :cspan:`1` pyarmor.cli.core [#]_
+     - :cspan:`1` pyarmor.cli.core
      - :cspan:`1` pyarmor.mini
      - 不需要 [#]_
    * - Python 版本
@@ -97,14 +104,10 @@ Pyarmor 能够生成 8 种不同类型的加密脚本 (`查看脚本示例`__)
 .. [#] 运行速度是指相互直接的比较，五星最快，:term:`rft` 接近没有加密的脚本
 .. [#] 不可逆加密是指技术上不可能只根据加密脚本恢复成为原来的脚本
 .. [#] 需要扩展模块意味着运行环境必须和 CPython 兼容，并安装预编译的扩展模块
-.. [#] 查看 `PyPI`__ 上面对应的包中的文件可以知道具体支持的平台
 .. [#] 不需要扩展模块意味着可以运行于任何 Python 支持的环境，例如 WASM，Jython 等
 
-__ https://github.com/dashingsoft/pyarmor/tree/master/docs/assets/
-__ https://pypi.org/
-
-性能比较
---------
+比较运行性能
+------------
 
 比较运行 1000 次 不同类型的加密脚本消耗的时间（毫秒）
 
@@ -193,12 +196,83 @@ __ https://pypi.org/
      - 18293
      - 12355
 
-Features and performances of different obfuscated script types
+支持的平台
+----------
 
-所有类型的加密脚本的发布和维护状态
-==================================
+.. flat-table:: 表-3. 加密脚本支持的平台表
+   :header-rows: 1
+   :stub-columns: 2
 
-.. flat-table:: 表-3. 加密脚本类型特征表
+   * - 系统架构
+     - Pyarmor 7 [#]_
+     - Pyarmor 8 [#]_
+     - Pyarmor 9 [#]_
+   * - linux
+     - * x86_64
+       * x86
+       * arm
+       * armv6
+       * armv7
+       * aarch32
+       * aarch64
+       * ppc64
+     - * x86_64
+       * x86
+       * armv7
+       * aarch64
+       * mips32el
+       * mips64el
+       * ppc64le
+       * riscv64
+       * loongarch64
+     - x86_64
+   * - windows
+     - :cspan:`2` x86_64, x86
+   * - darwin
+     - :cspan:`2` x86_64, arm64
+   * - alpine
+     - * x86_64
+       * arm
+       * mips32
+     - * x86_64
+       * aarch64
+       * mips32el
+       * mips64el
+       * ppc64le
+       * riscv64
+     -
+   * - android
+     - * armv7
+       * aarch64
+       * x86_64
+       * x86
+     - * armv7
+       * aarch64
+       * x86_64
+       * x86
+     -
+   * - freebsd
+     - :cspan:`2` x86_64
+   * - centos
+     - x86_64
+     - :cspan:`1`
+   * - cygwin
+     -
+     - x86_64
+     -
+
+.. [#] 更多内容请参考 `Pyarmor 7 支持的平台列表`__
+.. [#] 支持的 Python 版本请查看包 `pyarmor.cli.core`__ 中的文件
+.. [#] 支持的 Python 版本请查看包 `pyarmor.mini`__ 中的文件
+
+__ https://pyarmor.readthedocs.io/zh/v7.x/platforms.html
+__ https://pypi.org/project/pyarmor.cli.core/#files
+__ https://pypi.org/project/pyarmor.mini/#files
+
+发布和维护状态
+==============
+
+.. flat-table:: 表-4. 不同类型加密脚本的状态表
    :header-rows: 1
    :stub-columns: 2
 
@@ -222,8 +296,6 @@ Features and performances of different obfuscated script types
    * - :term:`vmc`
    * - :term:`ecc`
    * - :term:`rft`
-
-Status of all obfuscated script types
 
 .. _Status of Python versions: https://devguide.python.org/versions/
 .. _Python 3.16 发布计划: https://peps.python.org/pep-0826/
