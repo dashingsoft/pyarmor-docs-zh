@@ -109,7 +109,7 @@ Pyarmor 能够生成多种不同类型的加密脚本
 运行性能数据
 ------------
 
-首先加密测试脚本 file:`queens.py` 为不同的类型，然后记录运行 1000 次加密脚本消耗的时间（毫秒）
+首先加密测试脚本 :file:`queens.py` 为不同的类型，然后记录运行 1000 次加密脚本消耗的时间（毫秒）
 
 从 Python 3.11 开始，明显看到 Pyarmor 8 :term:`std` 类型的脚本的运行性能远低于未加密的脚本
 
@@ -223,9 +223,11 @@ Pyarmor 能够生成多种不同类型的加密脚本
        * ppc64le
        * riscv64
        * loongarch64
-     - x86_64
+     - * x86_64
+       * aarch64
    * - windows
-     - :cspan:`2` x86_64, x86
+     - :cspan:`1` x86_64, x86
+     - x86_64
    * - darwin
      - :cspan:`2` x86_64, arm64
    * - alpine
@@ -250,7 +252,8 @@ Pyarmor 能够生成多种不同类型的加密脚本
        * x86
      -
    * - freebsd
-     - :cspan:`2` x86_64
+     - :cspan:`1` x86_64
+     -
    * - centos
      - x86_64
      - :cspan:`1`
