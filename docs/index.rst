@@ -57,6 +57,7 @@
    part-4
    licenses
    questions
+   features
 
 索引表
 ======

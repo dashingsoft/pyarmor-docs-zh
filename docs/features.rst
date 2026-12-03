@@ -12,7 +12,7 @@
 比较不同加密脚本类型的特征和性能
 ================================
 
-Pyarmor 能够生成 8 种不同类型的加密脚本
+Pyarmor 能够生成 8 种不同类型的加密脚本 (`查看脚本示例`__)
 
 .. glossary::
 
@@ -100,6 +100,7 @@ Pyarmor 能够生成 8 种不同类型的加密脚本
 .. [#] 查看 `PyPI`__ 上面对应的包中的文件可以知道具体支持的平台
 .. [#] 不需要扩展模块意味着可以运行于任何 Python 支持的环境，例如 WASM，Jython 等
 
+__ https://github.com/dashingsoft/pyarmor/tree/master/docs/assets/
 __ https://pypi.org/
 
 性能比较
@@ -230,6 +231,41 @@ Status of all obfuscated script types
 不同类型加密脚本示例
 ====================
 
-`查看脚本示例`__
+原始脚本 :file:`foo.py`
 
-__ https://github.com/dashingsoft/pyarmor/docs/asserts/
+.. literalinclude:: assets/plain/foo.py
+
+old
+---
+
+.. literalinclude:: assets/old/foo.py
+
+std
+---
+
+.. literalinclude:: assets/std/foo.py
+
+bcc
+---
+
+.. literalinclude:: assets/bcc/foo.py
+
+mini
+----
+
+.. literalinclude:: assets/mini/foo.py
+
+vmc
+---
+
+.. literalinclude:: assets/vmc/foo.py
+
+ecc
+---
+
+.. literalinclude:: assets/ecc/foo.py
+
+rft
+---
+
+.. literalinclude:: assets/rft/foo.py
