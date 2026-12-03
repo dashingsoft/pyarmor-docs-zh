@@ -44,4 +44,4 @@
     $ cp keylist/pyarmor.rkey /opt/pyarmor/runtime_data/
     $ dist/foo
 
-.. include:: ../_common_definitions.txt
+.. include:: ../assets/_common_definitions.txt

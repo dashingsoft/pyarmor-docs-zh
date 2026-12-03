@@ -185,4 +185,4 @@ __ https://github.com/dashingsoft/pyarmor/issues/846
 
 * WASM 目前不支持，因为这需要把运行库的代码也编译成为 WASM，但是 WASM 是很容易就被反编译成为原来的 C 代码，为了安全性，所以目前没有支持 WASM 的计划。如果有更多的用户提出这个需求，会考虑实现一个轻量级的运行库，只支持能够运行 RFT 模式的加密脚本，但是目前还没有开发计划。
 
-.. include:: ../_common_definitions.txt
+.. include:: ../assets/_common_definitions.txt

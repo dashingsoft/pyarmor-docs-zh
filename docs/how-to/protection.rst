@@ -145,4 +145,4 @@ Pyarmor 可以确保各种使用 Python 自身提供的机制无法非法获取�
 
   __ https://github.com/extremecoders-re/pyinstxtractor/blob/master/pyinstxtractor.py
 
-.. include:: ../_common_definitions.txt
+.. include:: ../assets/_common_definitions.txt

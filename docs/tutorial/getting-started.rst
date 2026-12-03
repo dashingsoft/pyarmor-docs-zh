@@ -306,4 +306,4 @@ Pyarmor 8.4.6 之前的版本可以通过命令 `pyarmor-7 hdinfo` 查询硬件�
 
 还是没有找到？ 看一下 :ref:`如何在 Github 上提问 <asking questions>`.
 
-.. include:: ../_common_definitions.txt
+.. include:: ../assets/_common_definitions.txt

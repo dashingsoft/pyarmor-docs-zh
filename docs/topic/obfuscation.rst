@@ -296,4 +296,4 @@ pyarmor 首先设定搜索路径
 
 选项 :option:`--enable-themida` 和 :option:`--platform` 决定了运行辅助文件中需要那些动态库。
 
-.. include:: ../_common_definitions.txt
+.. include:: ../assets/_common_definitions.txt

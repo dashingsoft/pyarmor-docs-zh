@@ -28,4 +28,4 @@
 
 没有找到则使用默认的错误信息
 
-.. include:: ../_common_definitions.txt
+.. include:: ../assets/_common_definitions.txt

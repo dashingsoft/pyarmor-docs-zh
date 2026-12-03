@@ -270,4 +270,4 @@ BCC 模式是把部分函数转换成为 C 函数，应该模块装载时间略�
      - 降低性能
      - 提高安全性，主要是防止模块属性被外部脚本读取
 
-.. include:: ../_common_definitions.txt
+.. include:: ../assets/_common_definitions.txt

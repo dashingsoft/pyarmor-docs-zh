@@ -384,4 +384,4 @@ Pyarmor 需要使用 PyInstaller_ 打包好的可执行文件，请首先安装 
 
 如果打包出现问题，或者需要使用更多打包方面的功能，请参阅 :doc:`../topic/repack`
 
-.. include:: ../_common_definitions.txt
+.. include:: ../assets/_common_definitions.txt

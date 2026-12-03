@@ -470,4 +470,4 @@ Python 包 :mod:`pyarmor.cli.runtime` 提供了其他平台的预编译扩展模
     $ pyarmor gen key -e .10
     $ mv dist/pyarmor.rkey dist/pyarmor_runtime_000000
 
-.. include:: ../_common_definitions.txt
+.. include:: ../assets/_common_definitions.txt

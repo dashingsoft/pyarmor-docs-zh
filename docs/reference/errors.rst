@@ -201,4 +201,4 @@
 
 如果能够正常启动，那么应该可以解决这个问题
 
-.. include:: ../_common_definitions.txt
+.. include:: ../assets/_common_definitions.txt

@@ -111,4 +111,4 @@ Pyarmor 在装载完模块之后，会把模块级别的代码进行清理，清
 
 需要注意的是 `BCC 模式` 不会把模块级别的代码转换为 C 代码，所以如果使用了 :option:`--enable-bcc` ，一般不要使用模块级别的代码。
 
-.. include:: ../_common_definitions.txt
+.. include:: ../assets/_common_definitions.txt

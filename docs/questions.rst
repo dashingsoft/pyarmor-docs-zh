@@ -389,4 +389,4 @@ Pyarmor 是一个工具产品，不额外签订其他合同， `Pyarmor 最终�
 
   没有收益的代码和脚本都归属于一个特殊产品 non-profits，可以借用其他产品的许可证
 
-.. include:: _common_definitions.txt
+.. include:: assets/_common_definitions.txt

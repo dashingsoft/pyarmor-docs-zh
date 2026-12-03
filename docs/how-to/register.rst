@@ -676,4 +676,4 @@ __ https://github.com/dashingsoft/pyarmor/issues/1542
 
          $ pyarmor reg pyarmor-device-regfile-6000.1.zip
 
-.. include:: ../_common_definitions.txt
+.. include:: ../assets/_common_definitions.txt

@@ -201,4 +201,4 @@ Pyarmor 开发组需要核实项目的真实性，以及使用的合理性，然
 
 对于 CI/CD 管线来说，只需要使用分支 `master-obf` 就基本可以和以前的方式一样不受限制的运行
 
-.. include:: ../_common_definitions.txt
+.. include:: ../assets/_common_definitions.txt

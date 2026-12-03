@@ -414,4 +414,4 @@ Microsoft Office 产品系列不是一种产品，它包括的各个产品，例
 
   没有收益的代码和脚本都归属于一个特殊产品 non-profits，可以借用其他产品的许可证
 
-.. include:: _common_definitions.txt
+.. include:: assets/_common_definitions.txt

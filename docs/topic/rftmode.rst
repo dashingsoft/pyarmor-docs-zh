@@ -375,4 +375,4 @@ Pyarmor 使用内置的自动规则和人工配置的规则来分析脚本，并
     trace.rft            t1090:32 (! self.dwFlags)
     trace.rft            t1090:37 (wintypes.DWORD->pyarmor__27.DWORD)
 
-.. include:: ../_common_definitions.txt
+.. include:: ../assets/_common_definitions.txt

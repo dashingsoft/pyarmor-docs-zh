@@ -222,4 +222,4 @@ Termux 平台的额外补丁
 
    ``~`` 是当前登录用户的个人目录，可以通过查看环境变量 ``HOME`` 得到具体位置。使用不同用户登陆，路径 ``~`` 可能不一样。
 
-.. include:: ../_common_definitions.txt
+.. include:: ../assets/_common_definitions.txt

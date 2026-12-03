@@ -1171,4 +1171,4 @@ pyarmor build
 
 另外一种选择是直接使用命令 `pyarmor-7` 来和 Pyarmor 7.x 保持兼容。
 
-.. include:: ../_common_definitions.txt
+.. include:: ../assets/_common_definitions.txt

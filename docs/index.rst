@@ -66,4 +66,4 @@
 * :ref:`模块索引 <modindex>`
 * :ref:`搜索 <search>`
 
-.. include:: _common_definitions.txt
+.. include:: assets/_common_definitions.txt

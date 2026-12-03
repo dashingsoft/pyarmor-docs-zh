@@ -212,4 +212,4 @@ Cython
 
 像预想的那样会在控制台打印出 `Hello Cython`
 
-.. include:: ../_common_definitions.txt
+.. include:: ../assets/_common_definitions.txt

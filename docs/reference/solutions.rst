@@ -372,4 +372,4 @@ Darwin Apple Silicon 如果刚运行就崩溃，那么需要对扩展模块 `pyt
    - 解压 tar xJf cygwin-3.5.3-1.tar.xz
    - 提取其中的 cygcheck.exe
 
-.. include:: ../_common_definitions.txt
+.. include:: ../assets/_common_definitions.txt

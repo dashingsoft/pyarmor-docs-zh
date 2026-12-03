@@ -430,4 +430,4 @@ An example script:
        __assert_armored__(hello)
        hello('abc')
 
-.. include:: ../_common_definitions.txt
+.. include:: ../assets/_common_definitions.txt

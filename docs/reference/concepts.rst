@@ -258,4 +258,4 @@
 .. module:: pyarmor.cli.core.darwin
     :synopsis: 支持跨平台加密的包，仅提供所有 Darwin 平台运行加密脚本需要的预编译动态库
 
-.. include:: ../_common_definitions.txt
+.. include:: ../assets/_common_definitions.txt

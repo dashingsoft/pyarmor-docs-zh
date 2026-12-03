@@ -299,4 +299,4 @@ Apple M1 的 segment fault
 __ https://developer.apple.com/documentation/bundleresources/entitlements/com_apple_security_cs_allow-jit
 __ https://developer.apple.com/documentation/xcode/using-the-latest-code-signature-format/
 
-.. include:: ../_common_definitions.txt
+.. include:: ../assets/_common_definitions.txt

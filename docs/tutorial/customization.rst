@@ -274,4 +274,4 @@ Pyarmor 提供了加密插件可以用来对外部密钥添加注释，下面这
 
 .. seealso:: :ref:`plugins`
 
-.. include:: ../_common_definitions.txt
+.. include:: ../assets/_common_definitions.txt

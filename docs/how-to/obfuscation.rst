@@ -77,4 +77,4 @@ Pyarmor 对使用 PyInstaller 打包进行发布的方式提供了特别的保�
 
 __ https://docs.python.org/3.11/library/functions.html#compile
 
-.. include:: ../_common_definitions.txt
+.. include:: ../assets/_common_definitions.txt
