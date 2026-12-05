@@ -5,8 +5,8 @@
 .. _Pyarmor 7.x 在线文档: https://pyarmor.readthedocs.io/zh/v7.x/
 .. _Pyarmor 最终用户许可协议: https://github.com/dashingsoft/pyarmor/blob/master/LICENSE-ZH
 .. _Pyarmor Shopping Cart: https://jondy.github.io/paypal/index.html
-.. _Pyarmor V9 命令手册: https://pyarmor.eke.org.cn/archive/v9/docs/zh/user/man.html
-.. _Pyarmor V9 文档: https://pyarmor.eke.org.cn/v9.html
+.. _Pyarmor V9 命令手册: https://pyarmor.eke.org.cn/docs/zh/stable/user/man.html
+.. _Pyarmor V9 文档: https://pyarmor.eke.org.cn/docs/zh/stable/
 
 .. |pyarmor| replace:: :doc:`pyarmor <man>`
 .. |Pyarmor| replace:: :term:`Pyarmor`
