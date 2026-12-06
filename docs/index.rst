@@ -3,7 +3,7 @@
 ====================
 
 :版本: Pyarmor |release|
-:主页: |Home|
+:项目: |Home|
 :邮箱: |Contact|
 :作者: |Author|
 
@@ -47,6 +47,7 @@ __ https://pyarmor.eke.org.cn/docs/zh/stable/
    :maxdepth: 3
    :name: mastertoc
 
+   features
    part-1
    part-2
    part-3
@@ -54,7 +55,6 @@ __ https://pyarmor.eke.org.cn/docs/zh/stable/
    licenses
    licguide
    questions
-   features
 
 索引表
 ======
