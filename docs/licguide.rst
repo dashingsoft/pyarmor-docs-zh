@@ -2,7 +2,7 @@
  使用许可
 ==========
 
-.. seealso:: :doc:`licenses` :doc:`如何注册 Pyarmor<how-to/register>`
+.. seealso:: :doc:`licenses`, :doc:`如何注册 Pyarmor<how-to/register>`
 
 .. contents:: 内容
    :depth: 2
