@@ -56,6 +56,7 @@
    part-3
    part-4
    licenses
+   licguide
    questions
    features
 
