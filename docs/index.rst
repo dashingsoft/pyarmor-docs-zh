@@ -1,19 +1,15 @@
-============================
- Pyarmor |version| 用户文档
-============================
+====================
+ Pyarmor 8 用户文档
+====================
 
-:版本: |release|
-:主页: |Website|
+:版本: Pyarmor |release|
+:主页: |Home|
 :邮箱: |Contact|
 :作者: |Author|
 
-.. important::
+.. seealso:: `Pyarmor 9 用户文档`__
 
-   Pyarmor 9.1.0 中新增功能的文档也同时发布在新的 `Pyarmor V9 文档`_
-
-   包括三个新命令: `pyarmor init`, `pyarmor env`, `pyarmor build`
-
-   以及新的加密脚本类型: `rft`, `mini`, `vmc`, `ecc`
+__ https://pyarmor.eke.org.cn/docs/zh/stable/
 
 如何阅读本手册
 ==============
