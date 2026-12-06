@@ -16,7 +16,7 @@ Pyarmor 共有四种不同类型的许可证，适用于不同的构建环境
 .. flat-table:: 表-1. 不同许可证适用的构建环境
    :header-rows: 1
    :stub-columns: 1
-   :class: flat-table
+   :class: wy-text-center
 
    * -
      - 试用版
@@ -68,7 +68,7 @@ Pyarmor 共有四种不同类型的许可证，适用于不同的构建环境
 .. flat-table:: 表-2. 各种不同场景注册许可证的流程表
    :header-rows: 1
    :stub-columns: 2
-   :class: flat-table
+   :class: wy-text-center
 
    * - :cspan:`1` 构建设备
      - 基础版
