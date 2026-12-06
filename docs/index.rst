@@ -14,7 +14,7 @@ __ https://pyarmor.eke.org.cn/docs/zh/stable/
 如何阅读本手册
 ==============
 
-|Pyarmor| 有完备的文档系统，这里是帮助用户如何快速找到需要的相关内容
+|Pyarmor| 有完备的文档系统，这里是帮助用户如何快速找到 Pyarmor 8 功能相关的内容
 
 * :doc:`第一部分: 基础教程 <part-1>` 适合第一次使用 Pyarmor 的用户，这里以实例的形式一步接着一步的说明了加密脚本和包的最常用的场景。也可以先看看 :doc:`tutorial/getting-started`
 
