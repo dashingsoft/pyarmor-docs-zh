@@ -2,6 +2,13 @@
  使用许可
 ==========
 
+.. seealso:: :doc:`licenses` :doc:`如何注册 Pyarmor<how-to/register>`
+
+.. contents:: 内容
+   :depth: 2
+   :local:
+   :backlinks: top
+
 Pyarmor 共有四种不同类型的许可证，适用于不同的构建环境
 
 如果一个许可证无法满足构建环境的需求，基本解决方案是购买两个许可证组合使用
@@ -108,8 +115,6 @@ Pyarmor 共有四种不同类型的许可证，适用于不同的构建环境
 
 功能流程
 ========
-
-.. seealso:: :doc:`how-to/register`
 
 .. _activate-license:
 
