@@ -2,6 +2,8 @@
  许可模式
 ==========
 
+.. seealso:: :doc:`licguide`
+
 .. contents:: 内容
    :depth: 2
    :local:
@@ -9,7 +11,7 @@
 
 .. highlight:: console
 
-本文档仅适用于 `Pyarmor`_ 8.0 之后的版本，使用方法请参阅 :doc:`licguide`
+本文档仅适用于 `Pyarmor`_ 8.0 之后的版本。
 
 Pyarmor 发布在 `PyPI`_ ，可以直接使用下面的命令进行安装试用::
 
