@@ -272,7 +272,7 @@ Pyarmor 共有四种不同类型的许可证，适用于不同的构建环境
 
 - 在构建设备生成包含设备信息的文件::
 
-    pyarmor reg -g 1
+      pyarmor reg -g 1
 
   这会在当前目录下面生成一个文本文件 :file:`pyarmor-group-device.1`
 
@@ -281,7 +281,7 @@ Pyarmor 共有四种不同类型的许可证，适用于不同的构建环境
 
 - 执行下面的命令::
 
-    pyarmor reg -m pyarmor-group-device.1 pyarmor-regfile-8000.zip
+      pyarmor reg -m pyarmor-group-device.1 pyarmor-regfile-8000.zip
 
   许可证服务器会自动分配可用的设备编号，返回设备注册文件 :file:`pyarmor-device-regfile-8000.1.zip`
 
@@ -291,7 +291,7 @@ Pyarmor 共有四种不同类型的许可证，适用于不同的构建环境
 
 - 最后使用 :term:`设备注册文件` 在构建设备执行下面的命令进行注册::
 
-    pyarmor reg pyarmor-device-regfile-8000.1.zip
+      pyarmor reg pyarmor-device-regfile-8000.1.zip
 
 设备注册文件有效期一般为一年，到期之后需要更新，参考下面的更新流程
 
@@ -305,7 +305,7 @@ Pyarmor 共有四种不同类型的许可证，适用于不同的构建环境
 前提条件
 
 - 集团版许可证
-- 该设备已经分配设备编号
+- 该设备已经分配设备编号 (:ref:`register-workflow-3`)
 
 如果构建设备可以临时在线，直接执行下面的命令进行更新
 
