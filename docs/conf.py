@@ -49,7 +49,7 @@ source_suffix = '.rst'
 master_doc = 'index'
 
 # General information about the project.
-project = 'Pyarmor 8'
+project = 'Pyarmor 8 文档'
 copyright = '2018 - 2028 德新科技.'
 author = '赵俊德'
 
