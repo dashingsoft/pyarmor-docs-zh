@@ -244,15 +244,9 @@
 
 服务器会自动为该设备分配下一个可用的编号 2，返回的设备文件 `pyarmor-device-regfile-xxxx.2.zip`
 
-如果当前设备已经使用注册为集团版许可证，可以直接使用简化命令::
-
-    pyarmor reg -m pyarmor-group-device.1
-
-服务器返回的设备文件名称应该是下一个编号 `pyarmor-device-regfile-xxxx.3.zip`
-
 如果需要更新设备注册文件，使用选项 `-g` 指定设备编号，这样就不会分配下一个设备编号。例如::
 
-    pyarmor reg -m pyarmor-group-device.1 -g 1
+    pyarmor reg -m pyarmor-group-device.1 -g 1 pyarmor-regfile-xxxx.zip
 
 服务器依旧使用设备编号 1，并生成新的设备注册文件 `pyarmor-device-regfile-xxxx.1.zip`
 

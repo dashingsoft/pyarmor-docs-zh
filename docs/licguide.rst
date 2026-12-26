@@ -314,7 +314,7 @@ Pyarmor 共有四种不同类型的许可证，适用于不同的构建环境
 .. code-block:: bash
 
     pyarmor reg -g 1
-    pyarmor reg -m 1 -g 1
+    pyarmor reg -m 1 -g 1 pyarmor-regfile-8000.zip
 
 设备编号注意和原来的保持一致，否则会报错
 
