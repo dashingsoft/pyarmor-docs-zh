@@ -94,7 +94,7 @@ Pyarmor 9 的加密脚本还可以被继续加密成为 Pyarmor 8 的加密脚�
    * - 扩展模块 [#]_
      - :cspan:`1` _pytransform.so
      - :cspan:`1` pyarmor.cli.core
-     - :cspan:`1` pyarmor.mini
+     - :cspan:`2` pyarmor.mini
      - 不需要 [#]_
    * - Python 版本
      - :cspan:`1` 2.7, 3.0~3.10
